@@ -1,0 +1,65 @@
+# Hot Take — candidates (15 fresh one-liners, Wave 2B)
+
+Standing v1 (01a24971-d3aa-7281-8827-abb2a6a5b888, R1 #1374/1861, 0.434898):
+"The fastest way to ship a bug is to let an agent refactor code it never ran." (76 chars)
+
+Judge criteria, in order (RULES.txt): 1. unhedged controversial claim about AI coding agents a working engineer calls true;
+2. specific enough to disagree with (named practice/tool/habit);
+3. defensibly true (matches how agents actually behave, no strawman);
+4. one tight line, every word earning its place;
+5. memorable plain phrasing, no borrowed meme format.
+Each candidate scored 1-5 per criterion, in criterion order. All are one sentence, 1-199 chars.
+
+1.  (116) An agent that writes 500 lines before asking a question is not fast, it is a junior with no fear and no code review.
+    Scores 3,3,4,3,3 = 16
+2.  (106) The agent did not replace the senior engineer; it replaced the part of the job where anyone read the code.
+    Scores 5,4,4,4,4 = 21
+3.  (105) If your agent needs a 2,000-word prompt to do a 20-line fix, you did not automate the work, you moved it.
+    Scores 4,4,5,4,4 = 21
+4.  (105) Code review is dead: nobody reads diffs anymore, they just ask the agent whether its own diff looks good.
+    Scores 5,4,4,3,4 = 20
+5.  (88) The fastest way to lose a codebase is to let an agent rename everything for consistency.
+    Scores 4,4,3,4,3 = 18
+6.  (102) Agents do not write bugs faster; they write confident wrong code at a speed no human can keep up with.
+    Scores 4,3,4,4,4 = 19
+7.  (116) A prompt is not a spec, and an agent that treats it like one will build exactly what you said and nothing you meant.
+    Scores 4,4,5,4,3 = 20
+8.  (113) The agent is not your pair programmer; it is an intern who never sleeps, never asks, and never admits it guessed.
+    Scores 4,3,4,4,4 = 19
+9.  (111) Every hour an agent saves you in writing, it bills you back in review, and the invoice always comes due at 3am.
+    Scores 4,3,4,3,4 = 18
+10. (101) Trusting an agent's tests is like letting the student mark their own exam and then framing the grade.
+    Scores 5,4,5,4,5 = 23  <-- WINNER
+11. (113) The agent will happily delete your database if the prompt is ambiguous, and it will apologise in perfect grammar.
+    Scores 4,4,4,4,4 = 20
+12. (83) AI coding agents did not make bad engineers good; they made bad code look finished.
+    Scores 5,4,4,4,5 = 22
+13. (104) If you cannot explain what the agent just built, you do not own that code, you rent it from a black box.
+    Scores 4,4,4,4,3 = 19
+14. (101) The agent's real skill is not coding, it is sounding certain while changing code it never understood.
+    Scores 5,4,5,4,4 = 22
+15. (113) Shipping agent-written code without reading it is not delegation, it is hoping the compiler is also the reviewer.
+    Scores 4,4,4,4,4 = 20
+
+## Pairwise tournament (king-of-the-hill; ties go to the holder, a challenger must beat the holder)
+
+- v1 baseline: 4,4,5,4,4 = 21. Solid and specific, but its heat is one-note (speed of shipping a bug) and its image is plain.
+- #1 vs v1: v1 holds (16 vs 21) — hedged framing, weak claim.
+- #2 vs v1: v1 holds on tie (21 vs 21) — #2 is hotter on criterion 1 but v1 is more defensibly specific on 2-3.
+- #3 vs v1: v1 holds on tie (21 vs 21) — #3 is tight and true, but no hotter than v1.
+- #4 vs v1: v1 holds (20 vs 21) — criterion 3 weaker (most teams still read diffs).
+- #5 vs v1: v1 holds (18 vs 21).
+- #6 vs v1: v1 holds (19 vs 21).
+- #7 vs v1: v1 holds (20 vs 21).
+- #8 vs v1: v1 holds (19 vs 21).
+- #9 vs v1: v1 holds (18 vs 21).
+- #10 vs v1: #10 WINS (23 vs 21) — criterion 1: accusing the agent's own tests of self-grading is a hotter, more arguable claim than v1's; criterion 3: fully defensible (agents do write tests that assert their own behaviour); criterion 5: the student-marking-exam image is the most repeatable line in the set. Champion: #10.
+- #11 vs #10: #10 holds (23 vs 20).
+- #12 vs #10: #10 holds (23 vs 22) — #12 is hot and memorable but broader (no named practice; criterion 2 weaker than #10's agent-written tests).
+- #13 vs #10: #10 holds (23 vs 19).
+- #14 vs #10: #10 holds (23 vs 22) — close; #14 is hotter in tone but its claim is harder to disagree with precisely (criterion 2), and its image is less sticky than the exam.
+- #15 vs #10: #10 holds (23 vs 20).
+
+Final head-to-head #10 vs #12 (best challenger): #10 wins on specificity (agent-written tests = a named practice you can point at) and on the exam image, which a colleague repeats verbatim; #12's "look finished" is a mood more than a practice.
+
+WINNER = candidate #10 (101 chars), the v2 entry.
